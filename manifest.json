@@ -1,0 +1,8 @@
+{
+  "name": "Vôlei Quinta Categoria",
+  "short_name": "Vôlei",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#070c18",
+  "theme_color": "#070c18"
+}
